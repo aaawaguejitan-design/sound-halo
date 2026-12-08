@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "声晕",
+      "hasCanvas": true,
+      "bodyTextLen": 110,
+      "bodyTextHash": "c343e0540c55546261c653b6c7adf663024a6132fc8b51bad2aa65077b0c4fbc",
+      "bodyTextPrefix": "声晕 等待开始 · 条形 音乐可视化 先听一段演示 画面会跟着声音走。也可以用麦克风，或上传自己的音轨。底部能切换条形、环形、波",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "声晕",
+      "hasCanvas": true,
+      "bodyTextLen": 110,
+      "bodyTextHash": "c343e0540c55546261c653b6c7adf663024a6132fc8b51bad2aa65077b0c4fbc",
+      "bodyTextPrefix": "声晕 等待开始 · 条形 音乐可视化 先听一段演示 画面会跟着声音走。也可以用麦克风，或上传自己的音轨。底部能切换条形、环形、波",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
